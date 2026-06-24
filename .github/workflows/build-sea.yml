@@ -53,7 +53,7 @@ jobs:
       tag: ${{ steps.check.outputs.tag }}
       version: ${{ steps.check.outputs.version }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         if: github.event_name == 'workflow_dispatch'
 
       - id: check
@@ -135,7 +135,7 @@ jobs:
             asset: clef-windows-x64.exe
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ needs.check-tag.outputs.tag }}
 
@@ -225,7 +225,7 @@ jobs:
             asset: clef-agent-windows-x64.exe
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ needs.check-tag.outputs.tag }}
 
@@ -315,7 +315,7 @@ jobs:
     if: needs.check-tag.outputs.build_agent == 'true'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ needs.check-tag.outputs.tag }}
 
