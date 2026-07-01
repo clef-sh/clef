@@ -28,14 +28,14 @@
   "optionalDependencies": {
     "@aws-sdk/client-kms": "^3.500.0",
     "@azure/identity": "^4.0.0",
-    "@azure/keyvault-keys": "^4.8.0",
+    "@azure/keyvault-keys": "^4.10.2",
     "@google-cloud/kms": "^5.0.0"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/node": "^20.19.39",
     "jest": "^30.0.0",
-    "ts-jest": "^29.4.9",
+    "ts-jest": "^29.4.11",
     "typescript": "^5.4.0"
   },
   "publishConfig": {
