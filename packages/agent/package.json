@@ -26,7 +26,7 @@
   "dependencies": {
     "@aws-sdk/client-kms": "^3.500.0",
     "@azure/identity": "^4.0.0",
-    "@azure/keyvault-keys": "^4.8.0",
+    "@azure/keyvault-keys": "^4.10.2",
     "@clef-sh/runtime": "0.1.33",
     "@google-cloud/kms": "^5.0.0",
     "express": "^5.1.0"
@@ -35,10 +35,10 @@
     "@types/express": "^5.0.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^20.19.39",
-    "esbuild": "^0.28.0",
+    "esbuild": "^0.28.1",
     "jest": "^30.0.0",
     "postject": "^1.0.0-alpha.6",
-    "ts-jest": "^29.4.9",
+    "ts-jest": "^29.4.11",
     "tsx": "^4.21.0",
     "typescript": "^5.4.0"
   },
